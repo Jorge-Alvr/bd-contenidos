@@ -204,7 +204,7 @@ entity Persona_UEX {
 A continuación, escribe la primera jerarquía de Persona_UEX, cuyas subclases son **Empleado** y **Estudiante**. La llamaremos `por_tipo_relacion` y decide sus restricciones a partir de la imagen.
 
 Escribe el texto BigER necesario para modelar todo esto y visualiza el resultado en el diagrama en VS Code. Antes de continuar, asegúrate de entender cómo se está representando gráficamente todo.
-
+![[Pasted image 20261118103104.png]]
 ---
 ### Ejercicio 02 - Jerarquías (2)
 
@@ -227,7 +227,7 @@ A continuación, escribe la jerarquía `por_tipo_docente` para la especializaci�
 Fíjate en que es una jerarquía **multinivel**: `Docente` es subclase de `Empleado`, que a su vez es subclase de `Persona_UEX`.
 
 Escribe el texto BigER necesario para modelar todo esto y visualiza el resultado en el diagrama en VS Code. Antes de continuar, asegúrate de entender cómo se está representando gráficamente todo.
-
+![[Pasted image 20261118103949.png]]
 ---
 
 ### Ejercicio 03 - Jerarquías (3)
@@ -263,7 +263,7 @@ Por último, escribe una segunda jerarquía de **Estudiante_Politecnica**, por t
 Fíjate en que `Estudiante_Politecnica` tiene **dos jerarquías** distintas, cada una con su criterio y sus restricciones.
 
 Escribe el texto BigER necesario para modelar todo esto y visualiza el resultado en el diagrama en VS Code. Antes de continuar, asegúrate de entender cómo se está representando gráficamente todo.
-
+![[Pasted image 20261118104347.png]]
 ---
 
 ## Resolución del Enunciado ER 04 The Expanse Completo
@@ -278,7 +278,7 @@ Abre el archivo **ModeloTheExpanseCompleto.erd**, que será donde vamos a ir mod
 Para empezar, copia en este archivo el contenido del archivo **ModeloTheExpanseV1Simplificado.erd** que hiciste en el laboratorio anterior, ya que partiremos de él.
 
 Antes de seguir, puedes comprobar que partimos del modelo ER correcto copiando todo el contenido a continuación:
-
+![[Pasted image 20261118105348.png]]
 ---
 ### Ejercicio 05 - Enunciado ER 04 The Expanse Completo  (2)
 
